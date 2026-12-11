@@ -467,8 +467,9 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_6ada68da7dede",
@@ -1332,8 +1333,9 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_620eb6a70234a",
@@ -1845,8 +1847,9 @@
         "description": "There's no need to add black, white, or grey. The theme already has #ccc and #666 built in. These colors are set to variables in the _vars.scss file. These values can be overwritten in the main.scss or _vars.scss file in the child theme.",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_620ece8100338",
@@ -2639,8 +2642,9 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_696aa91db9069",
@@ -3264,8 +3268,9 @@
         "description": "All font sizes in this section will be active on the \"Reading Font Size\" page template.",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_65e230f08a799",
@@ -3621,8 +3626,9 @@
         "description": "All font sizes in this section will be active on the \"Reading Font Size\" page template.",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_620e74e59d50a",
@@ -4140,8 +4146,9 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_621575865c14f",
@@ -4440,8 +4447,9 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_620eb65024d73",
@@ -4793,8 +4801,9 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_621571a82ff9f",
@@ -5014,8 +5023,9 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     },
     {
         "key": "group_620e99e17c6fa",
@@ -5412,7 +5422,8 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
-        "ai_description": ""
+        "enable_acf_abilities": true,
+        "ai_description": "",
+        "allow_ai_access": false
     }
 ]

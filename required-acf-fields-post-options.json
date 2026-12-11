@@ -2123,7 +2123,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-post-types"
+                    "value": "acf-options-events-settings"
                 }
             ]
         ],
@@ -2137,7 +2137,7 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
+        "enable_acf_abilities": 1,
         "ai_description": ""
     },
     {
@@ -4261,7 +4261,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-post-types"
+                    "value": "acf-options-news-settings"
                 }
             ]
         ],
@@ -4275,7 +4275,7 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
+        "enable_acf_abilities": 1,
         "ai_description": ""
     },
     {
@@ -6517,7 +6517,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-post-types"
+                    "value": "acf-options-projects-settings"
                 }
             ]
         ],
@@ -6531,7 +6531,7 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
+        "enable_acf_abilities": 1,
         "ai_description": ""
     },
     {
@@ -8655,7 +8655,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-post-types"
+                    "value": "acf-options-resources-settings"
                 }
             ]
         ],
@@ -8669,7 +8669,7 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
+        "enable_acf_abilities": 1,
         "ai_description": ""
     },
     {
@@ -9377,6 +9377,29 @@
                         "maxlength": ""
                     },
                     {
+                        "key": "field_6b1c6479e6ce3",
+                        "label": "Name Font Size",
+                        "name": "name_font_size",
+                        "aria-label": "",
+                        "type": "number",
+                        "instructions": "This will default to the h4 font sizes. This field will overwrite the desktop h4 size.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": "",
+                        "max": "",
+                        "allow_in_bindings": 0,
+                        "placeholder": "",
+                        "step": "",
+                        "prepend": "",
+                        "append": ""
+                    },
+                    {
                         "key": "field_673f6ccee7052",
                         "label": "Name Color",
                         "name": "name_color",
@@ -9396,6 +9419,52 @@
                         "custom_palette_source": "",
                         "palette_colors": "",
                         "show_color_wheel": true
+                    },
+                    {
+                        "key": "field_6b1c644fe6ce1",
+                        "label": "Name Margin Bottom",
+                        "name": "name_margin_bottom",
+                        "aria-label": "",
+                        "type": "number",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": "",
+                        "max": "",
+                        "allow_in_bindings": 0,
+                        "placeholder": "",
+                        "step": "",
+                        "prepend": "",
+                        "append": ""
+                    },
+                    {
+                        "key": "field_6b1c645fe6ce2",
+                        "label": "Name Padding Bottom",
+                        "name": "name_padding_bottom",
+                        "aria-label": "",
+                        "type": "number",
+                        "instructions": "Use this to adjust the space between the name and the border if you are using it.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": "",
+                        "max": "",
+                        "allow_in_bindings": 0,
+                        "placeholder": "",
+                        "step": "",
+                        "prepend": "",
+                        "append": ""
                     },
                     {
                         "key": "field_673f6ccee7090",
@@ -9448,6 +9517,96 @@
                         "show_color_wheel": true
                     },
                     {
+                        "key": "field_6b1c6599e6ce6",
+                        "label": "Sub Title Font",
+                        "name": "sub_title_font",
+                        "aria-label": "",
+                        "type": "text",
+                        "instructions": "If you want to overwrite the \"Primary Font\" set in the general site settings, you can do that here. If nothing is filled in here, this field will default to the overall main site font. This is JUST the font string. DO NOT include the \"font-family:\" portion.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "maxlength": "",
+                        "allow_in_bindings": 1,
+                        "placeholder": "",
+                        "prepend": "",
+                        "append": ""
+                    },
+                    {
+                        "key": "field_6b1c65abe6ce7",
+                        "label": "Sub Title Font Size",
+                        "name": "sub_title_font_size",
+                        "aria-label": "",
+                        "type": "number",
+                        "instructions": "This will default to the h6 font sizes. This field will overwrite the desktop h6 size.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": "",
+                        "max": "",
+                        "allow_in_bindings": 0,
+                        "placeholder": "",
+                        "step": "",
+                        "prepend": "",
+                        "append": ""
+                    },
+                    {
+                        "key": "field_6b1c65b9e6ce8",
+                        "label": "Sub Title Color",
+                        "name": "sub_title_color",
+                        "aria-label": "",
+                        "type": "color_picker",
+                        "instructions": "If nothing is selected, this will default to the Primary Site Color set in the general site settings.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "enable_opacity": 0,
+                        "return_format": "string",
+                        "allow_in_bindings": 1,
+                        "show_custom_palette": 0,
+                        "show_color_wheel": 1,
+                        "custom_palette_source": "",
+                        "palette_colors": ""
+                    },
+                    {
+                        "key": "field_6b1c65c6e6ce9",
+                        "label": "Sub Title Margin Bottom",
+                        "name": "sub_title_margin_bottom",
+                        "aria-label": "",
+                        "type": "number",
+                        "instructions": "",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": "",
+                        "max": "",
+                        "allow_in_bindings": 0,
+                        "placeholder": "",
+                        "step": "",
+                        "prepend": "",
+                        "append": ""
+                    },
+                    {
                         "key": "field_673f6ccee710b",
                         "label": "Content Font",
                         "name": "content_font",
@@ -9466,6 +9625,29 @@
                         "prepend": "",
                         "append": "",
                         "maxlength": ""
+                    },
+                    {
+                        "key": "field_6b1c6502e6ce4",
+                        "label": "Content Font Size",
+                        "name": "content_font_size",
+                        "aria-label": "",
+                        "type": "number",
+                        "instructions": "This will effect the email, phone, and start year fields. This will default to the body font sizes. This field will overwrite the desktop body size.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": "",
+                        "max": "",
+                        "allow_in_bindings": 0,
+                        "placeholder": "",
+                        "step": "",
+                        "prepend": "",
+                        "append": ""
                     },
                     {
                         "key": "field_673f6ccee7148",
@@ -9487,6 +9669,52 @@
                         "custom_palette_source": "",
                         "palette_colors": "",
                         "show_color_wheel": true
+                    },
+                    {
+                        "key": "field_6b1c6511e6ce5",
+                        "label": "Content Margin Bottom",
+                        "name": "content_margin_bottom",
+                        "aria-label": "",
+                        "type": "number",
+                        "instructions": "This will effect the email, phone, and start year fields.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "min": "",
+                        "max": "",
+                        "allow_in_bindings": 0,
+                        "placeholder": "",
+                        "step": "",
+                        "prepend": "",
+                        "append": ""
+                    },
+                    {
+                        "key": "field_6b1c6915bedfb",
+                        "label": "Link Color",
+                        "name": "link_color",
+                        "aria-label": "",
+                        "type": "color_picker",
+                        "instructions": "If nothing is selected, this will default to the Link Color set in the general site settings.",
+                        "required": 0,
+                        "conditional_logic": 0,
+                        "wrapper": {
+                            "width": "",
+                            "class": "",
+                            "id": ""
+                        },
+                        "default_value": "",
+                        "enable_opacity": 0,
+                        "return_format": "string",
+                        "allow_in_bindings": 1,
+                        "show_custom_palette": 0,
+                        "show_color_wheel": 1,
+                        "custom_palette_source": "",
+                        "palette_colors": ""
                     },
                     {
                         "key": "field_673f6ccee7185",
@@ -9686,7 +9914,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-post-types"
+                    "value": "acf-options-team-settings"
                 }
             ]
         ],
@@ -9700,7 +9928,7 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "allow_ai_access": false,
+        "enable_acf_abilities": 1,
         "ai_description": ""
     }
 ]

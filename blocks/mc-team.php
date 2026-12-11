@@ -59,9 +59,9 @@ $thumb = $image['sizes'][ $size ];
             <?php } ?>
         </div>
         <div class="<?php echo $col_2; ?>">
-            <h2 class="h4"><?php echo $name; ?></h2>
+            <h2 class="h4 team_title"><?php echo $name; ?></h2>
             <?php if ($title) { ?>
-                <p><?php echo $title; ?></p>
+                <p class="h6 team_sub_title"><?php echo $title; ?></p>
             <?php } ?>
             <?php if ($phone) { ?>
                 <p><a href="tel:<?php echo $phone; ?>"><?php echo $phone_icon; ?><?php echo $phone; ?></a></p>

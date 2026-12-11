@@ -424,11 +424,48 @@ if( function_exists('acf_add_options_page') ) {
 		'parent_slug'	=> 'theme-general-settings',
         'capability' => 'manage_options',
 	));
+
+	acf_add_options_page(array(
+		'page_title' 	=> 'Theme Post Settings',
+		'menu_title'	=> 'Post Settings',
+		'menu_slug' 	=> 'theme-post-settings',
+		'capability'	=> 'edit_posts',
+        'capability' => 'manage_options',
+		'redirect'		=> false
+	));
 	
 	acf_add_options_sub_page(array(
-		'page_title' 	=> 'Theme Post Settings', 
-		'menu_title'	=> 'Post Types',
-		'parent_slug'	=> 'theme-general-settings',
+		'page_title' 	=> 'Theme News Settings', 
+		'menu_title'	=> 'News Settings',
+		'parent_slug'	=> 'theme-post-settings',
+        'capability' => 'manage_options',
+	));
+	
+	acf_add_options_sub_page(array(
+		'page_title' 	=> 'Theme Resources Settings', 
+		'menu_title'	=> 'Resources Settings',
+		'parent_slug'	=> 'theme-post-settings',
+        'capability' => 'manage_options',
+	));
+	
+	acf_add_options_sub_page(array(
+		'page_title' 	=> 'Theme Projects Settings', 
+		'menu_title'	=> 'Projects Settings',
+		'parent_slug'	=> 'theme-post-settings',
+        'capability' => 'manage_options',
+	));
+	
+	acf_add_options_sub_page(array(
+		'page_title' 	=> 'Theme Events Settings', 
+		'menu_title'	=> 'Events Settings',
+		'parent_slug'	=> 'theme-post-settings',
+        'capability' => 'manage_options',
+	));
+	
+	acf_add_options_sub_page(array(
+		'page_title' 	=> 'Theme Team Settings', 
+		'menu_title'	=> 'Team Settings',
+		'parent_slug'	=> 'theme-post-settings',
         'capability' => 'manage_options',
 	));
 	
@@ -472,6 +509,61 @@ function mc_custom_menu_page() {
         'dashicons-welcome-widgets-menus',  // Icon URL (can use dashicons)
         11                      // Position
     );
+}
+
+function youtube_embed_consistent( $url ) { 
+
+    $parsed_url = wp_parse_url( trim( $url ) );
+
+    if ( empty( $parsed_url['host'] ) ) {
+        return '';
+    }
+
+    $host = strtolower( $parsed_url['host'] );
+    $video_id = '';
+    $is_short = false;
+
+    if ( strpos( $host, 'youtu.be' ) !== false ) {
+
+        $video_id = trim( $parsed_url['path'], '/' );
+
+    } elseif ( strpos( $host, 'youtube.com' ) !== false ) {
+
+        if ( ! empty( $parsed_url['query'] ) ) {
+
+            parse_str( $parsed_url['query'], $query );
+
+            if ( ! empty( $query['v'] ) ) {
+                $video_id = $query['v'];
+            }
+        }
+
+        if ( empty( $video_id ) && ! empty( $parsed_url['path'] ) ) {
+
+            if ( preg_match( '#/embed/([^/]+)#', $parsed_url['path'], $matches ) ) {
+                $video_id = $matches[1];
+            }
+
+            if ( empty( $video_id ) && preg_match( '#/shorts/([^/]+)#', $parsed_url['path'], $matches ) ) {
+                $video_id = $matches[1];
+                $is_short = true;
+            }
+        }
+    }
+
+    if ( empty( $video_id ) ) {
+        return '';
+    }
+
+    $video_id = preg_replace( '/[^a-zA-Z0-9_-]/', '', $video_id );
+
+    return '<div class="youtube-responsive youtube-video"><iframe 
+        src="https://www.youtube.com/embed/' . esc_attr( $video_id ) . '" 
+        title="YouTube video player" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        allowfullscreen>
+    </iframe></div>';
 }
 
 function mc_load_more() {

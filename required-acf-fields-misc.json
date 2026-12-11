@@ -266,7 +266,7 @@
                 {
                     "param": "post_type",
                     "operator": "==",
-                    "value": "post"
+                    "value": "frm_display"
                 }
             ]
         ],
@@ -280,9 +280,8 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "enable_acf_abilities": true,
-        "ai_description": "",
-        "allow_ai_access": false
+        "enable_acf_abilities": 1,
+        "ai_description": ""
     },
     {
         "key": "group_69ebc3f083f04",
@@ -2276,14 +2275,7 @@
                 {
                     "param": "post_type",
                     "operator": "==",
-                    "value": "post"
-                }
-            ],
-            [
-                {
-                    "param": "post_type",
-                    "operator": "==",
-                    "value": "mc-resources"
+                    "value": "frm_display"
                 }
             ]
         ],
@@ -2297,9 +2289,8 @@
         "description": "",
         "show_in_rest": 0,
         "display_title": "",
-        "enable_acf_abilities": true,
-        "ai_description": "",
-        "allow_ai_access": false
+        "enable_acf_abilities": 1,
+        "ai_description": ""
     },
     {
         "key": "group_5d239353d61d2",

@@ -235,7 +235,8 @@ $team_expand_button_color: var(--team_expand_button_color);
 $team_expand_button_background: var(--team_expand_button_background);
 $team_expand_button_color_hover: var(--team_expand_button_color_hover);
 $team_expand_button_background_hover: var(--team_expand_button_background_hover); 
-$team_link_hover_color: var(--team_link_hover_color); 
+$team_link_color: var(--team_link_color); 
+$team_link_hover_color: var(--team_link_hover_color);  
 $team_block_or_table: var(--team_block_or_table);  
 
 $team_block_padding: var(--team_block_padding);  
@@ -253,6 +254,18 @@ $team_image_border_color_bottom: var(--team_image_border_color_bottom);
 $team_image_border_color_left: var(--team_image_border_color_left); 
 $team_name_border_bottom_width: var(--team_name_border_bottom_width); 
 $team_name_border_bottom_color: var(--team_name_border_bottom_color); 
+
+$team_name_margin_bottom: var(--team_name_margin_bottom);
+$team_name_padding_bottom: var(--team_name_padding_bottom);
+$team_sub_title_margin_bottom: var(--team_sub_title_margin_bottom);
+$team_content_margin_bottom: var(--team_content_margin_bottom);
+
+$team_name_font_size: var(--team_name_font_size);
+$team_sub_title_font_size: var(--team_sub_title_font_size);
+$team_content_font_size: var(--team_content_font_size);
+
+$team_sub_title_font: var(--team_sub_title_font);
+$team_sub_title_color: var(--team_sub_title_color);
 
 $news_background_color: var(--news_background_color);
 $news_background_hover_color: var(--news_background_hover_color);

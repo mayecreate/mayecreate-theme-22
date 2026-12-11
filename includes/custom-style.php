@@ -271,61 +271,61 @@ if($heading_6_font_size_reading) { $heading_6_font_size_reading = $heading_6_fon
 $heading_6_font_size_use_reading = $heading_6_font_size_reading / 10;
 
 $paragraph_margin_bottom = (get_field('paragraph_margin_bottom', 'option')); 
-if($paragraph_margin_bottom) { $paragraph_margin_bottom = $paragraph_margin_bottom; } else { $paragraph_margin_bottom = '20'; }
+if($paragraph_margin_bottom != "") { $paragraph_margin_bottom = $paragraph_margin_bottom; } else { $paragraph_margin_bottom = '20'; }
 $heading_2_margin_bottom = (get_field('heading_2_margin_bottom', 'option')); 
-if($heading_2_margin_bottom) { $heading_2_margin_bottom = $heading_2_margin_bottom; } else { $heading_2_margin_bottom = '20'; }
+if($heading_2_margin_bottom != "") { $heading_2_margin_bottom = $heading_2_margin_bottom; } else { $heading_2_margin_bottom = '20'; }
 $heading_3_margin_bottom = (get_field('heading_3_margin_bottom', 'option')); 
-if($heading_3_margin_bottom) { $heading_3_margin_bottom = $heading_3_margin_bottom; } else { $heading_3_margin_bottom = '20'; }
+if($heading_3_margin_bottom != "") { $heading_3_margin_bottom = $heading_3_margin_bottom; } else { $heading_3_margin_bottom = '20'; }
 $heading_4_margin_bottom = (get_field('heading_4_margin_bottom', 'option')); 
-if($heading_4_margin_bottom) { $heading_4_margin_bottom = $heading_4_margin_bottom; } else { $heading_4_margin_bottom = '20'; }
+if($heading_4_margin_bottom != "") { $heading_4_margin_bottom = $heading_4_margin_bottom; } else { $heading_4_margin_bottom = '20'; }
 $heading_5_margin_bottom = (get_field('heading_5_margin_bottom', 'option')); 
-if($heading_5_margin_bottom) { $heading_5_margin_bottom = $heading_5_margin_bottom; } else { $heading_5_margin_bottom = '20'; }
+if($heading_5_margin_bottom != "") { $heading_5_margin_bottom = $heading_5_margin_bottom; } else { $heading_5_margin_bottom = '20'; }
 $heading_6_margin_bottom = (get_field('heading_6_margin_bottom', 'option')); 
-if($heading_6_margin_bottom) { $heading_6_margin_bottom = $heading_6_margin_bottom; } else { $heading_6_margin_bottom = '20'; }
+if($heading_6_margin_bottom != "") { $heading_6_margin_bottom = $heading_6_margin_bottom; } else { $heading_6_margin_bottom = '20'; }
 
 $paragraph_margin_bottom_mobile = (get_field('paragraph_margin_bottom_mobile', 'option')); 
-if($paragraph_margin_bottom_mobile) { $paragraph_margin_bottom_mobile = $paragraph_margin_bottom_mobile; } else { $paragraph_margin_bottom_mobile = $paragraph_margin_bottom; }
+if($paragraph_margin_bottom_mobile != "") { $paragraph_margin_bottom_mobile = $paragraph_margin_bottom_mobile; } else { $paragraph_margin_bottom_mobile = $paragraph_margin_bottom; }
 $heading_2_margin_bottom_mobile = (get_field('heading_2_margin_bottom_mobile', 'option')); 
-if($heading_2_margin_bottom_mobile) { $heading_2_margin_bottom_mobile = $heading_2_margin_bottom_mobile; } else { $heading_2_margin_bottom_mobile = $heading_2_margin_bottom; }
+if($heading_2_margin_bottom_mobile != "") { $heading_2_margin_bottom_mobile = $heading_2_margin_bottom_mobile; } else { $heading_2_margin_bottom_mobile = $heading_2_margin_bottom; }
 $heading_3_margin_bottom_mobile = (get_field('heading_3_margin_bottom_mobile', 'option')); 
-if($heading_3_margin_bottom_mobile) { $heading_3_margin_bottom_mobile = $heading_3_margin_bottom_mobile; } else { $heading_3_margin_bottom_mobile = $heading_3_margin_bottom; }
+if($heading_3_margin_bottom_mobile != "") { $heading_3_margin_bottom_mobile = $heading_3_margin_bottom_mobile; } else { $heading_3_margin_bottom_mobile = $heading_3_margin_bottom; }
 $heading_4_margin_bottom_mobile = (get_field('heading_4_margin_bottom_mobile', 'option')); 
-if($heading_4_margin_bottom_mobile) { $heading_4_margin_bottom_mobile = $heading_4_margin_bottom_mobile; } else { $heading_4_margin_bottom_mobile = $heading_4_margin_bottom; }
+if($heading_4_margin_bottom_mobile != "") { $heading_4_margin_bottom_mobile = $heading_4_margin_bottom_mobile; } else { $heading_4_margin_bottom_mobile = $heading_4_margin_bottom; }
 $heading_5_margin_bottom_mobile = (get_field('heading_5_margin_bottom_mobile', 'option')); 
-if($heading_5_margin_bottom_mobile) { $heading_5_margin_bottom_mobile = $heading_5_margin_bottom_mobile; } else { $heading_5_margin_bottom_mobile = $heading_5_margin_bottom; }
+if($heading_5_margin_bottom_mobile != "") { $heading_5_margin_bottom_mobile = $heading_5_margin_bottom_mobile; } else { $heading_5_margin_bottom_mobile = $heading_5_margin_bottom; }
 $heading_6_margin_bottom_mobile = (get_field('heading_6_margin_bottom_mobile', 'option')); 
-if($heading_6_margin_bottom_mobile) { $heading_6_margin_bottom_mobile = $heading_6_margin_bottom_mobile; } else { $heading_6_margin_bottom_mobile = $heading_6_margin_bottom; }
+if($heading_6_margin_bottom_mobile != "") { $heading_6_margin_bottom_mobile = $heading_6_margin_bottom_mobile; } else { $heading_6_margin_bottom_mobile = $heading_6_margin_bottom; }
 
 $paragraph_margin_bottom_tablet = (get_field('paragraph_margin_bottom_tablet', 'option')); 
-if($paragraph_margin_bottom_tablet) { $paragraph_margin_bottom_tablet = $paragraph_margin_bottom_tablet; } else { $paragraph_margin_bottom_tablet = $paragraph_margin_bottom; }
+if($paragraph_margin_bottom_tablet != "") { $paragraph_margin_bottom_tablet = $paragraph_margin_bottom_tablet; } else { $paragraph_margin_bottom_tablet = $paragraph_margin_bottom; }
 $heading_2_margin_bottom_tablet = (get_field('heading_2_margin_bottom_tablet', 'option')); 
-if($heading_2_margin_bottom_tablet) { $heading_2_margin_bottom_tablet = $heading_2_margin_bottom_tablet; } else { $heading_2_margin_bottom_tablet = $heading_2_margin_bottom; }
+if($heading_2_margin_bottom_tablet != "") { $heading_2_margin_bottom_tablet = $heading_2_margin_bottom_tablet; } else { $heading_2_margin_bottom_tablet = $heading_2_margin_bottom; }
 $heading_3_margin_bottom_tablet = (get_field('heading_3_margin_bottom_tablet', 'option')); 
-if($heading_3_margin_bottom_tablet) { $heading_3_margin_bottom_tablet = $heading_3_margin_bottom_tablet; } else { $heading_3_margin_bottom_tablet = $heading_3_margin_bottom; }
+if($heading_3_margin_bottom_tablet != "") { $heading_3_margin_bottom_tablet = $heading_3_margin_bottom_tablet; } else { $heading_3_margin_bottom_tablet = $heading_3_margin_bottom; }
 $heading_4_margin_bottom_tablet = (get_field('heading_4_margin_bottom_tablet', 'option')); 
-if($heading_4_margin_bottom_tablet) { $heading_4_margin_bottom_tablet = $heading_4_margin_bottom_tablet; } else { $heading_4_margin_bottom_tablet = $heading_4_margin_bottom; }
+if($heading_4_margin_bottom_tablet != "") { $heading_4_margin_bottom_tablet = $heading_4_margin_bottom_tablet; } else { $heading_4_margin_bottom_tablet = $heading_4_margin_bottom; }
 $heading_5_margin_bottom_tablet = (get_field('heading_5_margin_bottom_tablet', 'option')); 
-if($heading_5_margin_bottom_tablet) { $heading_5_margin_bottom_tablet = $heading_5_margin_bottom_tablet; } else { $heading_5_margin_bottom_tablet = $heading_5_margin_bottom; }
+if($heading_5_margin_bottom_tablet != "") { $heading_5_margin_bottom_tablet = $heading_5_margin_bottom_tablet; } else { $heading_5_margin_bottom_tablet = $heading_5_margin_bottom; }
 $heading_6_margin_bottom_tablet = (get_field('heading_6_margin_bottom_tablet', 'option')); 
-if($heading_6_margin_bottom_tablet) { $heading_6_margin_bottom_tablet = $heading_6_margin_bottom_tablet; } else { $heading_6_margin_bottom_tablet = $heading_6_margin_bottom; }
+if($heading_6_margin_bottom_tablet != "") { $heading_6_margin_bottom_tablet = $heading_6_margin_bottom_tablet; } else { $heading_6_margin_bottom_tablet = $heading_6_margin_bottom; }
 
 $paragraph_max_width = (get_field('paragraph_max_width', 'option')); 
 if($paragraph_max_width) { $paragraph_max_width = $paragraph_max_width; } else { $paragraph_max_width = '99999'; }
 
 $paragraph_margin_bottom_reading = (get_field('paragraph_margin_bottom_reading', 'option')); 
-if($paragraph_margin_bottom_reading) { $paragraph_margin_bottom_reading = $paragraph_margin_bottom_reading; } else { $paragraph_margin_bottom_reading = '10'; }
+if($paragraph_margin_bottom_reading != "") { $paragraph_margin_bottom_reading = $paragraph_margin_bottom_reading; } else { $paragraph_margin_bottom_reading = '10'; }
 $heading_1_margin_bottom_reading = (get_field('heading_1_margin_bottom_reading', 'option')); 
-if($heading_1_margin_bottom_reading) { $heading_1_margin_bottom_reading = $heading_1_margin_bottom_reading; } else { $heading_1_margin_bottom_reading = '30'; }
+if($heading_1_margin_bottom_reading != "") { $heading_1_margin_bottom_reading = $heading_1_margin_bottom_reading; } else { $heading_1_margin_bottom_reading = '30'; }
 $heading_2_margin_bottom_reading = (get_field('heading_2_margin_bottom_reading', 'option')); 
-if($heading_2_margin_bottom_reading) { $heading_2_margin_bottom_reading = $heading_2_margin_bottom_reading; } else { $heading_2_margin_bottom_reading = '20'; }
+if($heading_2_margin_bottom_reading != "") { $heading_2_margin_bottom_reading = $heading_2_margin_bottom_reading; } else { $heading_2_margin_bottom_reading = '20'; }
 $heading_3_margin_bottom_reading = (get_field('heading_3_margin_bottom_reading', 'option')); 
-if($heading_3_margin_bottom_reading) { $heading_3_margin_bottom_reading = $heading_3_margin_bottom_reading; } else { $heading_3_margin_bottom_reading = '20'; }
+if($heading_3_margin_bottom_reading != "") { $heading_3_margin_bottom_reading = $heading_3_margin_bottom_reading; } else { $heading_3_margin_bottom_reading = '20'; }
 $heading_4_margin_bottom_reading = (get_field('heading_4_margin_bottom_reading', 'option')); 
-if($heading_4_margin_bottom_reading) { $heading_4_margin_bottom_reading = $heading_4_margin_bottom_reading; } else { $heading_4_margin_bottom_reading = '20'; }
+if($heading_4_margin_bottom_reading != "") { $heading_4_margin_bottom_reading = $heading_4_margin_bottom_reading; } else { $heading_4_margin_bottom_reading = '20'; }
 $heading_5_margin_bottom_reading = (get_field('heading_5_margin_bottom_reading', 'option')); 
-if($heading_5_margin_bottom_reading) { $heading_5_margin_bottom_reading = $heading_5_margin_bottom_reading; } else { $heading_5_margin_bottom_reading = '20'; }
+if($heading_5_margin_bottom_reading != "") { $heading_5_margin_bottom_reading = $heading_5_margin_bottom_reading; } else { $heading_5_margin_bottom_reading = '20'; }
 $heading_6_margin_bottom_reading = (get_field('heading_6_margin_bottom_reading', 'option')); 
-if($heading_6_margin_bottom_reading) { $heading_6_margin_bottom_reading = $heading_6_margin_bottom_reading; } else { $heading_6_margin_bottom_reading = '20'; }
+if($heading_6_margin_bottom_reading != "") { $heading_6_margin_bottom_reading = $heading_6_margin_bottom_reading; } else { $heading_6_margin_bottom_reading = '20'; }
 
 $heading_1_color = (get_field('heading_1_color', 'option')); 
 	if($heading_1_color) { $heading_1_color = $heading_1_color; } else { $heading_1_color = '#fff'; }
@@ -478,6 +478,7 @@ if($team_options) {
 	$team_expand_button_background = $team_options['expand_button_background'];
 	$team_expand_button_color_hover = $team_options['expand_button_color_hover'];
 	$team_expand_button_background_hover = $team_options['expand_button_background_hover'];
+	$team_link_color = $team_options['link_color'];
 	$team_link_hover_color = $team_options['link_hover_color'];
 	$team_block_or_table = $team_options['block_or_table'];
 	$team_block_padding = $team_options['block_padding'];
@@ -495,6 +496,16 @@ if($team_options) {
 	$team_image_border_color_left = $team_options['image_border_color_left'];
 	$team_name_border_bottom_width = $team_options['name_border_bottom_width'];
 	$team_name_border_bottom_color = $team_options['name_border_bottom_color'];
+	
+	$team_name_margin_bottom = $team_options['name_margin_bottom'];
+	$team_name_padding_bottom = $team_options['name_padding_bottom'];
+	$team_name_font_size = $team_options['name_font_size'];
+	$team_sub_title_font = $team_options['sub_title_font'];
+	$team_sub_title_font_size = $team_options['sub_title_font_size'];
+	$team_sub_title_color = $team_options['sub_title_color'];
+	$team_sub_title_margin_bottom = $team_options['sub_title_margin_bottom'];
+	$team_content_font_size = $team_options['content_font_size'];
+	$team_content_margin_bottom = $team_options['content_margin_bottom'];
 
 }
 if ($team_background_color) { $team_background_color = $team_background_color; } else { $team_background_color = 'transparent'; }
@@ -510,6 +521,7 @@ if ($team_expand_button_color) { $team_expand_button_color = $team_expand_button
 if ($team_expand_button_background) { $team_expand_button_background = $team_expand_button_background; } else { $team_expand_button_background = $button_background_color; }
 if ($team_expand_button_color_hover) { $team_expand_button_color_hover = $team_expand_button_color_hover; } else { $team_expand_button_color_hover = $button_hover_color; }
 if ($team_expand_button_background_hover) { $team_expand_button_background_hover = $team_expand_button_background_hover; } else { $team_expand_button_background_hover = $button_hover_background_color; }
+if ($team_link_color) { $team_link_color = $team_link_color; } else { $team_link_color = $link_color; }
 if ($team_link_hover_color) { $team_link_hover_color = $team_link_hover_color; } else { $team_link_hover_color = $link_hover_color; }
 if ($team_block_or_table == "table") { $team_block_or_table = "table"; } else { $team_block_or_table = "block"; }
 if ($team_block_padding) { $team_block_padding = $team_block_padding; } else { $team_block_padding = '20'; }
@@ -527,6 +539,23 @@ if ($team_image_border_color_right) { $team_image_border_color_right = $team_ima
 if ($team_image_border_color_bottom) { $team_image_border_color_bottom = $team_image_border_color_bottom; } else { $team_image_border_color_bottom = $team_image_border_color; };
 if ($team_name_border_bottom_width) { $team_name_border_bottom_width = $team_name_border_bottom_width; } else { $team_name_border_bottom_width = '0'; };
 if ($team_name_border_bottom_color) { $team_name_border_bottom_color = $team_name_border_bottom_color; } else { $team_name_border_bottom_color = 'transparent'; };
+
+if ($team_name_margin_bottom != "") { $team_name_margin_bottom = $team_name_margin_bottom; } else { $team_name_margin_bottom = '10'; };
+if ($team_name_padding_bottom != "") { $team_name_padding_bottom = $team_name_padding_bottom; } else { $team_name_padding_bottom = '10'; };
+if ($team_sub_title_margin_bottom != "") { $team_sub_title_margin_bottom = $team_sub_title_margin_bottom; } else { $team_sub_title_margin_bottom = '10'; };
+if ($team_content_margin_bottom != "") { $team_content_margin_bottom = $team_content_margin_bottom; } else { $team_content_margin_bottom = '10'; };
+
+if($team_name_font_size) { $team_name_font_size = $team_name_font_size; } else { $team_name_font_size = $heading_4_font_size; }
+if($team_name_font_size) { $team_name_font_size_use = $team_name_font_size / 10; } else { $team_name_font_size_use = $heading_4_font_size_use; }
+ 
+if($team_sub_title_font_size) { $team_sub_title_font_size = $team_sub_title_font_size; } else { $team_sub_title_font_size = $heading_6_font_size; }
+if($team_sub_title_font_size) { $team_sub_title_font_size_use = $team_sub_title_font_size / 10; } else { $team_sub_title_font_size_use = $heading_6_font_size_use; }
+
+if($team_content_font_size) { $team_content_font_size = $team_content_font_size; } else { $team_content_font_size = $body_font_size; }
+if($team_content_font_size) { $team_content_font_size_use = $team_content_font_size / 10; } else { $team_content_font_size_use = $body_font_size_use; }
+
+if ($team_sub_title_font) { $team_sub_title_font = $team_sub_title_font; } else { $team_sub_title_font = $main_heading_font; }
+if ($team_sub_title_color) { $team_sub_title_color = $team_sub_title_color; } else { $team_sub_title_color = $secondary_color; }
 
 
 $news_options = get_field('news_options', 'option');
@@ -1293,6 +1322,7 @@ $event_list_categories_size_mobile_use = $event_list_categories_size_mobile / 10
 	--team_expand_button_background: <?php echo $team_expand_button_background; ?>;
 	--team_expand_button_color_hover: <?php echo $team_expand_button_color_hover; ?>;
 	--team_expand_button_background_hover: <?php echo $team_expand_button_background_hover; ?>;
+	--team_link_color: <?php echo $team_link_color; ?>;
 	--team_link_hover_color: <?php echo $team_link_hover_color; ?>;
 	--team_block_or_table: <?php echo $team_block_or_table; ?>;
 
@@ -1311,7 +1341,20 @@ $event_list_categories_size_mobile_use = $event_list_categories_size_mobile / 10
 	--team_image_border_color_left: <?php echo $team_image_border_color_left; ?>;
 	--team_name_border_bottom_width: <?php echo $team_name_border_bottom_width; ?>px;
 	--team_name_border_bottom_color: <?php echo $team_name_border_bottom_color; ?>;
+
 	
+	--team_name_margin_bottom: <?php echo $team_name_margin_bottom; ?>px;
+	--team_name_padding_bottom: <?php echo $team_name_padding_bottom; ?>px;
+	--team_sub_title_margin_bottom: <?php echo $team_sub_title_margin_bottom; ?>px;
+	--team_content_margin_bottom: <?php echo $team_content_margin_bottom; ?>px;
+
+	--team_name_font_size: <?php echo $team_name_font_size_use; ?>rem;
+	--team_sub_title_font_size: <?php echo $team_sub_title_font_size_use; ?>rem;
+	--team_content_font_size: <?php echo $team_content_font_size_use; ?>rem;
+	
+	--team_sub_title_font: <?php echo $team_sub_title_font; ?>;
+	--team_sub_title_color: <?php echo $team_sub_title_color; ?>;
+
 	--news_background_color: <?php echo $news_background_color; ?>;
 	--news_background_hover_color: <?php echo $news_background_hover_color; ?>;
 	--news_post_padding: <?php echo $news_post_padding; ?>px;

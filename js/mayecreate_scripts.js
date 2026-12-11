@@ -273,6 +273,18 @@ $('#load-more-event').on('click', function(){
 	newPageevent++;
 });
 
+document.addEventListener('click', function (e) {
+    var link = e.target.closest('.mm-menu .mm-listview a:not(.mm-next)');
+    if (!link) return;
+
+    var href = link.getAttribute('href');
+    if (!href || href.charAt(0) === '#') return;
+
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    window.location.href = link.href;
+}, true);
+
   /* 
   *  This section is the OLD lightslider stuff. Uncomment it if you need it.
   *

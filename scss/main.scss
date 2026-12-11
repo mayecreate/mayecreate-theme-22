@@ -1,10 +1,14 @@
 @use 'vars';
 
+#wpadminbar {
+    position: fixed !important;
+}
 html {
 	background: none;
 	font-size:62.5%;
 	-webkit-font-smoothing: antialiased;
 	overflow-x: hidden;  
+    margin-top: 0 !important;
 }
 body { 
 	font-family: vars.$main_font; 
@@ -16,6 +20,12 @@ body {
 	-webkit-font-smoothing: antialiased;
 	background-color: vars.$body_background_color; 
 } 
+body, p, .p {
+    word-break: break-word;
+}
+body.logged-in #pagewrapper {
+    padding-top: 32px !important;
+}
 body.page-template-page-reading {
 	font-size: vars.$body_font_size_mobile;
 }
@@ -29,7 +39,6 @@ body.page-template-page-reading {
 }
 .no-container {
 	max-width: 100% !important;
-	overflow-x: hidden !important;
 }
 .container.container-home {
 	max-width: vars.$home_container_width;
@@ -88,19 +97,24 @@ iframe {
 	height: 0;
 	overflow: hidden; 
 }
-.responsive-video iframe {
+.responsive-video iframe.youtube-responsive {
 	position: absolute;
 	top: 0;
 	left: 0;
 	width: 100%;
-	height: 100%;
+    aspect-ratio: 16 / 9;
 }
-strong, b, .b {
-	font-weight: 700 !important;
+.youtube-responsive { 
+    width: 100%;
+    aspect-ratio: 16 / 9;
 }
-.semi {
-	font-weight: 600 !important;
-}
+.youtube-responsive iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+    margin-bottom: 0px !important;
+} 
 
 /* COOKIE NOTICE
 ========================================== */
@@ -1598,9 +1612,6 @@ img {
 	border-bottom: vars.$team_border_width solid vars.$team_border_color_bottom;
 	border-left: vars.$team_border_width solid vars.$team_border_color_left;
 }
-.team_block_wrapper p {
-	margin-bottom: 10px; 
-}
 .team_block_wrapper img {
 	display: block;
 	margin: 0 auto 10px auto;
@@ -1611,15 +1622,25 @@ img {
 	border-bottom: vars.$team_image_border_width solid vars.$team_image_border_color_bottom;
 	border-left: vars.$team_image_border_width solid vars.$team_image_border_color_left;
 }
-.team_block_wrapper h2 {
+.team_block_wrapper .team_title {
 	color: vars.$team_name_color;
 	font-family: vars.$team_name_font;
 	border-bottom: vars.$team_name_border_bottom_width solid vars.$team_name_border_bottom_color;
-	padding-bottom: 10px;
+	padding-bottom: vars.$team_name_padding_bottom;
+	margin-bottom: vars.$team_name_margin_bottom;
 }
-.team_block_wrapper p, .team_block_wrapper a:link, .team_block_wrapper a:visited {
+.team_block_wrapper .team_sub_title {
+	color: vars.$team_sub_title_color;
+	font-family: vars.$team_sub_title_font;
+	margin-bottom: vars.$team_sub_title_margin_bottom;
+}
+.team_block_wrapper p {
 	color: vars.$team_content_color;
 	font-family: vars.$team_content_font;
+	margin-bottom: vars.$team_content_margin_bottom;
+}
+.team_block_wrapper a:link, .team_block_wrapper a:visited {
+	color: vars.$team_link_color;
 }
 .team_block_wrapper a:hover, .team_block_wrapper a:active {
 	color: vars.$team_link_hover_color;
@@ -2338,6 +2359,15 @@ a.event_link_wrapper:hover .event_img_wrapper:after {
 .margin_bottom_30 {
 	margin-bottom: 30px !important;
 }
+.margin_bottom_15 {
+	margin-bottom: 15px !important;
+}
+.margin_bottom_10 {
+	margin-bottom: 10px !important;
+}
+.margin_bottom_5 {
+	margin-bottom: 5px !important;
+}
 .margin_bottom_0 {
 	margin-bottom: 0px !important;
 }
@@ -2357,6 +2387,15 @@ a.event_link_wrapper:hover .event_img_wrapper:after {
 }
 .title_font {
 	font-family: vars.$header_font !important;
+}
+.body_font {
+	font-family: vars.$main_font !important;
+}
+strong, b, .b {
+	font-weight: 700 !important;
+}
+.semi {
+	font-weight: 600 !important;
 }
 /* LIGHTSLIDER FIX
 ====================================  */
@@ -2490,6 +2529,131 @@ p.login-username input, p.login-password input {
         background-attachment: scroll !important;
     }
 }
+
+/* COMMENTS */
+.comment_wrapper {
+    max-width: 1024px;
+    margin: 0 auto 30px auto;
+}
+.comment-form-comment label {
+    display: block;
+    width: 100%;
+    font-weight: 600;
+}
+.comments-area, .comment-form-comment {
+    width: 100%;
+}
+.comments-area h3 {
+	display: none;
+}
+.comments-area ol {
+  list-style-type: none;
+}
+.commentlist {
+	padding: 0px;
+	margin: 0px;
+}
+.commentlist li {
+	margin: 0px;
+	margin-bottom: 30px;
+    padding: 30px;
+}
+.commentlist > li:nth-child(odd) {
+    background-color: vars.$grey;
+}
+#comments a {
+	color: vars.$base_color;
+}
+#comments a:hover {
+	color: vars.$additional_theme_color_2;
+}
+.comment-author {
+	font-weight: 700;
+	font-size: 20px;
+}
+.comment-author cite {
+	font-style: normal; 
+}
+.comment-form-comment, .comment-form-author, .comment-form-email, .comment-form-url {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: flex-start;
+	font-family: vars.$main_font;
+}
+.comment-form-comment textarea, .comment-form-author input, .comment-form-email input, .comment-form-url input {
+	border: 2px solid vars.$additional_theme_color_1;
+	background-color: vars.$white; 
+    display: block;
+    width: 100%;
+}
+.comment-form-url { 
+	display: none;
+}
+.comment-form .submit {
+	background-color: vars.$additional_theme_color_2;
+	color: vars.$white;
+	border: none;
+	border-radius: vars.$button_border_radius;
+	padding: 10px 20px;
+	transition: all ease-in-out 0.3s;
+    margin-top: 30px !important;
+}
+.comment-form .submit:hover {
+	background-color: vars.$base_color;
+}
+.comments-area .required-field-message {
+    display: block;
+}
+
+/* SEARCH AND FILTER
+====================================  */
+.search-filter-field * {
+    border-radius: 0px !important;
+}
+.search-filter-field {
+    position: relative;
+}
+.search-filter-field button {
+    border: 0 none !important;
+    line-height: 100%;
+	padding: vars.$button_padding_top vars.$button_padding_right vars.$button_padding_bottom vars.$button_padding_left;
+	background: vars.$button_background_color !important;
+	color: vars.$button_color !important;
+}
+.search-filter-field button:hover {
+	background: vars.$button_hover_background_color !important;
+	color: vars.$button_hover_color !important;
+}
+.wp-block-search__label, .search-filter-label {
+	font-weight: vars.$heading_2_font_weight;
+}
+.search-filter-field *::placeholder {
+	font-weight: vars.$heading_2_font_weight;
+    line-height: 100% !important;
+}
+.search-filter-field {
+	margin-bottom: 20px !important;
+	display: block !important;  
+}
+.search-filter-field__input {
+	font-weight: vars.$heading_2_font_weight;
+    transition: all 0.14s ease-in-out;
+    border-width: 2px !important;
+}
+.search-filter-field__input:hover {
+    opacity: .75;
+}
+.search-filter-field--control-type-load_more button {
+    display: table; 
+    margin: 0 auto 30px !important;
+}
+.search-filter-input-button--hidden {
+    display: none !important;
+}
+.wp-block-search__label, .search-filter-label {
+    font-size: vars.$header_6_font_size_mobile !important;
+}
+
 
 		/* Small devices (576px and up). This is anything labeled "sm" in bootstrap. */
 		@media (min-width: 576px) {
@@ -3143,6 +3307,11 @@ p.login-username input, p.login-password input {
 					.event_link_wrapper p {
 						font-size: vars.$event_content_font_size_tablet;
 					}
+					/* S&F FONT SIZES
+					====================================  */
+					.wp-block-search__label, .search-filter-label {
+						font-size: vars.$header_6_font_size_tablet !important;
+					}
 				}
 						/* Larger-er devices (desktops, 1024px and up). This is NOT a breakpoint in bootstrap. */
 						@media (min-width: 1024px) { 
@@ -3378,6 +3547,15 @@ p.login-username input, p.login-password input {
 										.event_link_wrapper p {
 											font-size: vars.$event_content_font_size;
 										}
+										.team_block_wrapper .team_title {
+											font-size: vars.$team_name_font_size;
+										}
+										.team_block_wrapper .team_sub_title {
+											font-size: vars.$team_sub_title_font_size;
+										}
+										.team_block_wrapper p {
+											font-size: vars.$team_content_font_size;
+										}
 										/* TYPOGRAPHY: FONT SIZE OVERRIDES
 										====================================  */
 										.has-medium-font-size {
@@ -3406,6 +3584,12 @@ p.login-username input, p.login-password input {
 										====================================  */
 										.column_4 {
 											columns: 4;
+										}
+										
+										/* S&F FONT SIZES
+										====================================  */
+										.wp-block-search__label, .search-filter-label {
+											font-size: vars.$header_6_font_size !important;
 										}
 										
 									}

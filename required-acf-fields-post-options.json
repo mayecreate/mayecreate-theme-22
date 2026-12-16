@@ -2123,7 +2123,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-events-settings"
+                    "value": "acf-options-events"
                 }
             ]
         ],
@@ -4261,7 +4261,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-news-settings"
+                    "value": "theme-post-settings"
                 }
             ]
         ],
@@ -6517,7 +6517,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-projects-settings"
+                    "value": "acf-options-projects"
                 }
             ]
         ],
@@ -8655,7 +8655,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-resources-settings"
+                    "value": "acf-options-resources"
                 }
             ]
         ],
@@ -9914,7 +9914,7 @@
                 {
                     "param": "options_page",
                     "operator": "==",
-                    "value": "acf-options-team-settings"
+                    "value": "acf-options-team-block"
                 }
             ]
         ],

@@ -73,7 +73,7 @@ if($resource_options) { ?>
 
 		<?php // query
 		$wp_query = new WP_Query( $args );
-
+		$total_posts = $wp_query->found_posts;
 		// loop
 		while( $wp_query->have_posts() )
 		{
@@ -86,7 +86,7 @@ if($resource_options) { ?>
 		<?php wp_reset_query();?>
 	</div>
     
-<?php if ($number_of_posts) { ?>
+<?php if ($total_posts > $number_of_posts) { ?>
 	<div id="$"></span>
 	<div class="row">
 		<div class="col-md-12">

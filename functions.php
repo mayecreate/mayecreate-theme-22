@@ -435,36 +435,29 @@ if( function_exists('acf_add_options_page') ) {
 	));
 	
 	acf_add_options_sub_page(array(
-		'page_title' 	=> 'Theme News Settings', 
-		'menu_title'	=> 'News Settings',
-		'parent_slug'	=> 'theme-post-settings',
-        'capability' => 'manage_options',
-	));
-	
-	acf_add_options_sub_page(array(
 		'page_title' 	=> 'Theme Resources Settings', 
-		'menu_title'	=> 'Resources Settings',
+		'menu_title'	=> 'Resources',
 		'parent_slug'	=> 'theme-post-settings',
         'capability' => 'manage_options',
 	));
 	
 	acf_add_options_sub_page(array(
 		'page_title' 	=> 'Theme Projects Settings', 
-		'menu_title'	=> 'Projects Settings',
+		'menu_title'	=> 'Projects',
 		'parent_slug'	=> 'theme-post-settings',
         'capability' => 'manage_options',
 	));
 	
 	acf_add_options_sub_page(array(
 		'page_title' 	=> 'Theme Events Settings', 
-		'menu_title'	=> 'Events Settings',
+		'menu_title'	=> 'Events',
 		'parent_slug'	=> 'theme-post-settings',
         'capability' => 'manage_options',
 	));
 	
 	acf_add_options_sub_page(array(
 		'page_title' 	=> 'Theme Team Settings', 
-		'menu_title'	=> 'Team Settings',
+		'menu_title'	=> 'Team Block',
 		'parent_slug'	=> 'theme-post-settings',
         'capability' => 'manage_options',
 	));

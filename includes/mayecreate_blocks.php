@@ -111,129 +111,114 @@ function register_acf_block_types() {
 			'keywords'          => array( 'button' ),
 		)
 	);
-	$post_type_selector = get_field('post_type_selector', 'option');
-	if ($post_type_selector == 'news') {
-		// register a featured posts block.
-		acf_register_block_type(
-			array(
-				'name'              => 'featured-posts',
-				'title'             => __('MC Featured Posts'),
-				'description'       => __('Add a featured posts block to your page.'),
-				'render_template'   => 'blocks/featured-posts.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'featured', 'posts', 'post' ),
-			)
-		);
-		// register a posts page block.
-		acf_register_block_type(
-			array(
-				'name'              => 'posts-page',
-				'title'             => __('MC Posts Page'),
-				'description'       => __('Add a posts page block to your page.'),
-				'render_template'   => 'blocks/posts-page.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'page', 'posts', 'post' ),
-			)
-		);
-	}  
-	$post_type_selector_resource = get_field('post_type_selector_resource', 'option');
-	if ($post_type_selector_resource == 'resources') {
-		// register a featured resources block.
-		acf_register_block_type(
-			array(
-				'name'              => 'featured-resources',
-				'title'             => __('MC Featured Resources'),
-				'description'       => __('Add a featured resources block to your page.'),
-				'render_template'   => 'blocks/featured-resources.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'featured', 'resources', 'resource' ),
-			)
-		);
-		// register a resources page block.
-		acf_register_block_type(
-			array(
-				'name'              => 'resources-page',
-				'title'             => __('MC Resources Page'),
-				'description'       => __('Add a resources page block to your page.'),
-				'render_template'   => 'blocks/resources-page.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'page', 'resources', 'resource' ),
-			)
-		);
-	} 
-	$post_type_selector_events = get_field('post_type_selector_events', 'option');
-	if ($post_type_selector_events == 'events') {
-		// register a featured events block.
-		acf_register_block_type(
-			array(
-				'name'              => 'featured-events',
-				'title'             => __('MC Featured Events'),
-				'description'       => __('Add a featured events block to your page.'),
-				'render_template'   => 'blocks/featured-events.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'featured', 'events', 'event' ),
-			)
-		);
-		// register a events page block.
-		acf_register_block_type(
-			array(
-				'name'              => 'events-page',
-				'title'             => __('MC Events Page'),
-				'description'       => __('Add a events page block to your page.'),
-				'render_template'   => 'blocks/events-page.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'page', 'events', 'event' ),
-			)
-		);
-	} 
-	$post_type_selector_team = get_field('post_type_selector_team', 'option');
-	if ($post_type_selector_team == 'team') {
-		// register a team member block.
-		acf_register_block_type(
-			array(
-				'name'              => 'mc-team',
-				'title'             => __('MC Team'),
-				'description'       => __('Add a team block to your page.'),
-				'render_template'   => 'blocks/mc-team.php',
-				'category'          => 'formatting',
-				'icon'              => 'groups',
-				'keywords'          => array( 'featured', 'team', 'teams', 'people' ),
-			) 
-		); 
-	}  
-	$post_type_selector_project = get_field('post_type_selector_project', 'option');
-	if ($post_type_selector_project == 'projects') {
-		// register a featured posts block.
-		acf_register_block_type(
-			array(
-				'name'              => 'featured-projects',
-				'title'             => __('MC Featured Projects'),
-				'description'       => __('Add a featured projects block to your page.'),
-				'render_template'   => 'blocks/featured-projects.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'featured', 'project' , 'projects' ),
-			)
-		);
-		// register a posts page block.
-		acf_register_block_type(
-			array(
-				'name'              => 'projects-page',
-				'title'             => __('MC Projects Page'),
-				'description'       => __('Add a projects page block to your page.'),
-				'render_template'   => 'blocks/projects-page.php',
-				'category'          => 'formatting',
-				'icon'              => 'admin-post',
-				'keywords'          => array( 'page', 'projects', 'project' ),
-			)
-		);
-	}
+	// register a featured posts block.
+	acf_register_block_type(
+		array(
+			'name'              => 'featured-posts',
+			'title'             => __('MC Featured Posts'),
+			'description'       => __('Add a featured posts block to your page.'),
+			'render_template'   => 'blocks/featured-posts.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'featured', 'posts', 'post' ),
+		)
+	);
+	// register a posts page block.
+	acf_register_block_type(
+		array(
+			'name'              => 'posts-page',
+			'title'             => __('MC Posts Page'),
+			'description'       => __('Add a posts page block to your page.'),
+			'render_template'   => 'blocks/posts-page.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'page', 'posts', 'post' ),
+		)
+	);
+	// register a featured resources block.
+	acf_register_block_type(
+		array(
+			'name'              => 'featured-resources',
+			'title'             => __('MC Featured Resources'),
+			'description'       => __('Add a featured resources block to your page.'),
+			'render_template'   => 'blocks/featured-resources.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'featured', 'resources', 'resource' ),
+		)
+	);
+	// register a resources page block.
+	acf_register_block_type(
+		array(
+			'name'              => 'resources-page',
+			'title'             => __('MC Resources Page'),
+			'description'       => __('Add a resources page block to your page.'),
+			'render_template'   => 'blocks/resources-page.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'page', 'resources', 'resource' ),
+		)
+	);
+	// register a featured events block.
+	acf_register_block_type(
+		array(
+			'name'              => 'featured-events',
+			'title'             => __('MC Featured Events'),
+			'description'       => __('Add a featured events block to your page.'),
+			'render_template'   => 'blocks/featured-events.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'featured', 'events', 'event' ),
+		)
+	);
+	// register a events page block.
+	acf_register_block_type(
+		array(
+			'name'              => 'events-page',
+			'title'             => __('MC Events Page'),
+			'description'       => __('Add a events page block to your page.'),
+			'render_template'   => 'blocks/events-page.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'page', 'events', 'event' ),
+		)
+	);
+	// register a team member block.
+	acf_register_block_type(
+		array(
+			'name'              => 'mc-team',
+			'title'             => __('MC Team'),
+			'description'       => __('Add a team block to your page.'),
+			'render_template'   => 'blocks/mc-team.php',
+			'category'          => 'formatting',
+			'icon'              => 'groups',
+			'keywords'          => array( 'featured', 'team', 'teams', 'people' ),
+		) 
+	); 
+	// register a featured posts block.
+	acf_register_block_type(
+		array(
+			'name'              => 'featured-projects',
+			'title'             => __('MC Featured Projects'),
+			'description'       => __('Add a featured projects block to your page.'),
+			'render_template'   => 'blocks/featured-projects.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'featured', 'project' , 'projects' ),
+		)
+	);
+	// register a posts page block.
+	acf_register_block_type(
+		array(
+			'name'              => 'projects-page',
+			'title'             => __('MC Projects Page'),
+			'description'       => __('Add a projects page block to your page.'),
+			'render_template'   => 'blocks/projects-page.php',
+			'category'          => 'formatting',
+			'icon'              => 'admin-post',
+			'keywords'          => array( 'page', 'projects', 'project' ),
+		)
+	);
 }
 
 // Check if function exists and hook into setup.

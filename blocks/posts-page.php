@@ -53,10 +53,9 @@ if($news_options) { ?>
 		'cat' => $post_category,
 		'paged' => $paged,
 		); ?>
-
 		<?php // query
 		$wp_query = new WP_Query( $args );
-
+		$total_posts = $wp_query->found_posts;
 		// loop
 		while( $wp_query->have_posts() )
 		{
@@ -68,8 +67,7 @@ if($news_options) { ?>
 		<!--Reset Query-->
 		<?php wp_reset_query();?>
 	</div>
-    
-<?php if ($number_of_posts) { ?>
+<?php if ($total_posts > $number_of_posts) { ?>
 	<div id="!"></div>
 	<div class="row">
 		<div class="col-md-12">
